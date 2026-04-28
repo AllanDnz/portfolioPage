@@ -1,0 +1,158 @@
+export const profile = {
+  name: "Allan Cristhian",
+  initials: "AC",
+  email: "allancristhianjpa@gmail.com",
+  github: "https://github.com/AllanDnz",
+  instagram: "https://www.instagram.com/httpsdnzallan/",
+  resume: "/curriculo-allan-cristhian.pdf",
+  headline: "Desenvolvedor Full Stack Jr.",
+  summary:
+    "Sou Allan Cristhian, estudante de Engenharia da Computação pela UFPB e desenvolvedor com experiência em soluções escaláveis, mensageria, Banco de dados relacionais, aplicando princípios como Clean Code e boas práticas de arquitetura.",
+  availability: "Aberto a oportunidades e projetos",
+};
+
+export const navigationItems = [
+  { href: "#sobre", label: "Sobre" },
+  { href: "#projetos", label: "Projetos" },
+  { href: "#experiencia", label: "Experiencia" },
+  { href: "#skills", label: "Skills" },
+  { href: "#contato", label: "Contato" },
+];
+
+export const quickStats = [
+  { value: "Asaas", label: "Estagiário de Eng. de Software"},
+  { value: "Formação", label: "Eng. da Comp." },
+  { value: "Full Stack", label: "Jr" },
+];
+
+export const codeHighlights = [
+  'stack: "Java (Spring Boot), Angular, SQL, Python",',
+  'focus: "Full stack e APIs REST",',
+  'architecture: "Clean Code, SOLID, design em camadas",',
+  'async: "Filas, mensageria e processamento assíncrono",',
+  'workflow: "Docker, Git, JIRA, Postman, metodologias ágeis",',
+];
+
+export const aboutParagraphs = [
+  "Sou um desenvolvedor com foco em full stack e construção de soluções bem estruturadas, com qualidade, organização e escalabilidade. Tenho experiência com POO, boas práticas como Clean Code e SOLID, além de modelagem de dados e consultas SQL.",
+  "Também atuo com desenvolvimento e testes de APIs utilizando Postman ou Insomnia, além de metodologias ágeis como Scrum e Kanban no dia a dia.",
+];
+
+export const projects = [
+  {
+    label: "Full stack",
+    title: "Akon Cup",
+    detailHref: "/projetos/akon-cup/",
+    description:
+      "Aplicacao web de bolao esportivo com palpites por partida, autenticacao, ranking, historico de apostas e area administrativa para importacao e manutencao de jogos.",
+    longDescription:
+      "Projeto full stack desacoplado, com frontend Angular consumindo API REST em Spring Boot. O backend centraliza autenticacao JWT, autorizacao por perfil e regras de disponibilidade dos dados, enquanto o frontend entrega uma experiencia responsiva com rotas protegidas, empty states, loading states, toasts, modais, dark mode persistido e fluxos administrativos.",
+    tags: ["Angular", "TypeScript", "SCSS", "Spring Boot", "Spring Security", "JWT", "JPA", "Railway", "Vercel"],
+    highlights: [
+      "Standalone components, rotas por feature, guards e interceptor HTTP para token JWT.",
+      "Fluxos de apostas, ranking, minhas apostas, FAQ de regras e liberacao progressiva de dados.",
+      "Backend com API REST, regras de negocio centralizadas, perfis de acesso e persistencia relacional.",
+    ],
+    images: [
+      { src: "/projects/akon-cup/jogos.png", alt: "Tela de jogos do Akon Cup" },
+      { src: "/projects/akon-cup/minhas-apostas.png", alt: "Tela de minhas apostas do Akon Cup" },
+      { src: "/projects/akon-cup/ranking.png", alt: "Tela de ranking do Akon Cup" },
+      { src: "/projects/akon-cup/empty-state-palpites-do-dia.png", alt: "Empty state da tela de palpites do dia" },
+      { src: "/projects/akon-cup/faq-regras.png", alt: "Modal de FAQ de regras do Akon Cup" },
+      { src: "/projects/akon-cup/modal-novidades.png", alt: "Modal de novidades do Akon Cup" },
+      { src: "/projects/akon-cup/admin-protegido.png", alt: "Tela administrativa protegida do Akon Cup" },
+      { src: "/projects/akon-cup/jogos-empty-state.png", alt: "Empty state da tela de jogos" },
+    ],
+    links: [
+      { href: "/projetos/akon-cup/", label: "Ver projeto" },
+      { href: "https://github.com/AllanDnz", label: "GitHub" },
+    ],
+  },
+  {
+    label: "Financeiro",
+    title: "Finance App",
+    description:
+      "Aplicacao financeira para organizar receitas, despesas e indicadores de acompanhamento, com foco em clareza visual e evolucao incremental.",
+    longDescription:
+      "Projeto pensado para consolidar boas praticas de frontend, componentizacao, modelagem de dados e experiencia de usuario em fluxos de controle financeiro pessoal.",
+    tags: ["React", "JavaScript", "CSS", "Dados", "UI responsiva"],
+    highlights: [
+      "Organizacao de lancamentos por tipo e periodo.",
+      "Componentes reutilizaveis para cards, listas e indicadores.",
+      "Base preparada para evoluir com filtros, graficos e persistencia.",
+    ],
+    links: [
+      { href: "#contato", label: "Detalhes" },
+      { href: "https://github.com/AllanDnz", label: "GitHub" },
+    ],
+  },
+];
+
+export const skillGroups = [
+  {
+    title: "Habilidades tecnicas",
+    sections: [
+      {
+        title: "Linguagens",
+        skills: ["Java", "JavaScript", "Python", "Typescript"],
+      },
+      {
+        title: "Frameworks",
+        skills: ["Spring Boot", "Groovy", "Grails", "Angular", "Django", "NextjJs"],
+      },
+      {
+        title: "Banco de dados",
+        skills: ["MySQL", "PostgreSQL", "SQL Server"],
+      },
+      {
+        title: "Workflow e ferramentas",
+        skills: ["Git", "GitHub", "Docker", "JIRA", "Postman", "Scrum", "Kanban"],
+      },
+    ],
+  },
+  {
+    title: "Habilidades interpessoais",
+    skills: [
+      "Proatividade",
+      "Comunicacao clara",
+      "Colaboracao em equipe",
+      "Adaptabilidade",
+      "Receptividade a feedbacks",
+      "Aprendizado continuo",
+    ],
+  },
+];
+
+export const timelineItems = [
+  {
+    title: "Asaas - Estagiario de Engenharia de Software",
+    description: `
+      No Asaas, atuei no desenvolvimento e manutenção de funcionalidades
+      nos produtos de Análise, Antecipação e Recuperação de crédito,
+      contribuindo diretamente para a evolução contínua dessas soluções.
+
+      Trabalhei com foco em qualidade de código e organização, aplicando
+      boas práticas como Clean Architecture, princípios SOLID e orientação
+      a objetos.
+
+      Tive experiência com integrações e fluxos críticos, lidando com regras
+      de negócio relacionadas a pagamentos. Também atuei na implementação
+      de soluções envolvendo processamento assíncrono, filas e mensageria.
+
+      Possuo experiência em modelagem de dados, além da criação e
+      otimização de queries SQL utilizadas nas regras de negócio do sistema.
+
+      Atuei na validação de funcionalidades por meio de testes de integração
+      e testes end-to-end (E2E), além da documentação de funcionalidades
+      existentes e novas.
+
+      Também participei de rotinas de suporte a incidentes, analisando e
+      corrigindo problemas em produção, contribuindo para a estabilidade
+      e confiabilidade dos serviços.
+
+      Utilizei metodologias ágeis como Scrum e Kanban, com gestão de tarefas
+      via JIRA, além de ferramentas como Postman para testes de APIs e
+      validação de fluxos.
+      `,
+  },
+];
