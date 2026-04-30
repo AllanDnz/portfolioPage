@@ -1,4 +1,4 @@
-export const profile = {
+﻿export const profile = {
   name: "Allan Cristhian",
   initials: "AC",
   email: "allancristhianjpa@gmail.com",
@@ -7,22 +7,22 @@ export const profile = {
   resume: "/curriculo-allan-cristhian.pdf",
   headline: "Desenvolvedor Full Stack Jr.",
   summary:
-    "Sou Allan Cristhian, estudante de Engenharia da Computação pela UFPB e desenvolvedor com experiência em soluções escaláveis, mensageria, Banco de dados relacionais, aplicando princípios como Clean Code e boas práticas de arquitetura.",
+    "Sou Allan Cristhian, estudante de Engenharia da Computação pela UFPB e desenvolvedor com experiência em soluções escaláveis, mensageria e bancos de dados relacionais, aplicando princípios como Clean Code e boas práticas de arquitetura.",
   availability: "Aberto a oportunidades e projetos",
 };
 
 export const navigationItems = [
   { href: "#sobre", label: "Sobre" },
   { href: "#projetos", label: "Projetos" },
-  { href: "#experiencia", label: "Experiencia" },
+  { href: "#experiencia", label: "Experiência" },
   { href: "#skills", label: "Skills" },
   { href: "#contato", label: "Contato" },
 ];
 
 export const quickStats = [
-  { value: "Asaas", label: "Estagiário de Eng. de Software"},
+  { value: "Asaas", label: "Estagiário de Eng. de Software" },
   { value: "Formação", label: "Eng. da Comp." },
-  { value: "Full Stack", label: "Jr" },
+  { value: "Full Stack", label: "Jr." },
 ];
 
 export const codeHighlights = [
@@ -44,14 +44,14 @@ export const projects = [
     title: "Akon Cup",
     detailHref: "/projetos/akon-cup/",
     description:
-      "Aplicacao web de bolao esportivo com palpites por partida, autenticacao, ranking, historico de apostas e area administrativa para importacao e manutencao de jogos.",
+      "Aplicação web de bolão esportivo com palpites por partida, autenticação, ranking, histórico de apostas e área administrativa para importação e manutenção de jogos.",
     longDescription:
-      "Projeto full stack desacoplado, com frontend Angular consumindo API REST em Spring Boot. O backend centraliza autenticacao JWT, autorizacao por perfil e regras de disponibilidade dos dados, enquanto o frontend entrega uma experiencia responsiva com rotas protegidas, empty states, loading states, toasts, modais, dark mode persistido e fluxos administrativos.",
+      "Projeto full stack desacoplado, com frontend Angular consumindo uma API REST em Spring Boot. O backend centraliza autenticação JWT, autorização por perfil e regras de disponibilidade dos dados, enquanto o frontend entrega uma experiência responsiva com rotas protegidas, empty states, loading states, toasts, modais, dark mode persistido e fluxos administrativos.",
     tags: ["Angular", "TypeScript", "SCSS", "Spring Boot", "Spring Security", "JWT", "JPA", "Railway", "Vercel"],
     highlights: [
       "Standalone components, rotas por feature, guards e interceptor HTTP para token JWT.",
-      "Fluxos de apostas, ranking, minhas apostas, FAQ de regras e liberacao progressiva de dados.",
-      "Backend com API REST, regras de negocio centralizadas, perfis de acesso e persistencia relacional.",
+      "Fluxos de apostas, ranking, minhas apostas, FAQ de regras e liberação progressiva de dados.",
+      "Backend com API REST, regras de negócio centralizadas, perfis de acesso e persistência relacional.",
     ],
     images: [
       { src: "/projects/akon-cup/jogos.png", alt: "Tela de jogos do Akon Cup" },
@@ -72,14 +72,14 @@ export const projects = [
     label: "Financeiro",
     title: "Finance App",
     description:
-      "Aplicacao financeira para organizar receitas, despesas e indicadores de acompanhamento, com foco em clareza visual e evolucao incremental.",
+      "Aplicação financeira para organizar receitas, despesas e indicadores de acompanhamento, com foco em clareza visual e evolução incremental.",
     longDescription:
-      "Projeto pensado para consolidar boas praticas de frontend, componentizacao, modelagem de dados e experiencia de usuario em fluxos de controle financeiro pessoal.",
-    tags: ["React", "JavaScript", "CSS", "Dados", "UI responsiva"],
+      "Projeto pensado para consolidar boas práticas de desenvolvimento, com componentes reutilizáveis, organização por feature e arquitetura preparada para evolução. A proposta também é ampliar o entendimento de regras de negócio, planejamento e escalonamento de sistemas financeiros utilizados em bancos, fintechs e sistemas internos.",
+    tags: ["Angular", "TypeScript", "SCSS", "Spring Boot", "Spring Security", "JWT", "JPA", "Flyway"],
     highlights: [
-      "Organizacao de lancamentos por tipo e periodo.",
-      "Componentes reutilizaveis para cards, listas e indicadores.",
-      "Base preparada para evoluir com filtros, graficos e persistencia.",
+      "Organização de lançamentos por tipo e período.",
+      "Componentes reutilizáveis para cards, listas e indicadores.",
+      "Base preparada para evoluir com filtros, gráficos e persistência.",
     ],
     links: [
       { href: "#contato", label: "Detalhes" },
@@ -90,15 +90,15 @@ export const projects = [
 
 export const skillGroups = [
   {
-    title: "Habilidades tecnicas",
+    title: "Habilidades técnicas",
     sections: [
       {
         title: "Linguagens",
-        skills: ["Java", "JavaScript", "Python", "Typescript"],
+        skills: ["Java", "JavaScript", "Python", "TypeScript"],
       },
       {
         title: "Frameworks",
-        skills: ["Spring Boot", "Groovy", "Grails", "Angular", "Django", "NextjJs"],
+        skills: ["Spring Boot", "Groovy", "Grails", "Angular", "Django", "Next.js"],
       },
       {
         title: "Banco de dados",
@@ -114,21 +114,21 @@ export const skillGroups = [
     title: "Habilidades interpessoais",
     skills: [
       "Proatividade",
-      "Comunicacao clara",
-      "Colaboracao em equipe",
+      "Comunicação clara",
+      "Colaboração em equipe",
       "Adaptabilidade",
       "Receptividade a feedbacks",
-      "Aprendizado continuo",
+      "Aprendizado contínuo",
     ],
   },
 ];
 
 export const timelineItems = [
   {
-    title: "Asaas - Estagiario de Engenharia de Software",
+    title: "Asaas - Estagiário de Engenharia de Software",
     description: `
       No Asaas, atuei no desenvolvimento e manutenção de funcionalidades
-      nos produtos de Análise, Antecipação e Recuperação de crédito,
+      nos produtos de Análise, Antecipação e Recuperação de Crédito,
       contribuindo diretamente para a evolução contínua dessas soluções.
 
       Trabalhei com foco em qualidade de código e organização, aplicando

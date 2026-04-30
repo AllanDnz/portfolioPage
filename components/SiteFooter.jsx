@@ -1,10 +1,10 @@
-import { profile } from "@/data/portfolio";
+﻿import { profile } from "@/data/portfolio";
+import styles from "./SiteFooter.module.scss";
 
 export function SiteFooter() {
   return (
-    <footer>
+    <footer className={styles.footer}>
       <span>{profile.name}</span>
-      <span>Portfolio pronto para GitHub Pages ou Vercel.</span>
     </footer>
   );
 }

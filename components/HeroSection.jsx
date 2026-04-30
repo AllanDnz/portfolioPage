@@ -1,41 +1,42 @@
-import { codeHighlights, profile, quickStats } from "@/data/portfolio";
+﻿import { codeHighlights, profile, quickStats } from "@/data/portfolio";
+import styles from "./HeroSection.module.scss";
 
 export function HeroSection() {
   return (
-    <section className="hero">
-      <div className="hero-content">
+    <section className={styles.hero}>
+      <div className={styles.content}>
         <h1>{profile.headline}</h1>
-        <p className="hero-copy">{profile.summary}</p>
-        <div className="hero-actions" aria-label="Acoes principais">
-          <a className="button button-primary" href="#projetos">
+        <p className={styles.copy}>{profile.summary}</p>
+        <div className={styles.actions} aria-label="Ações principais">
+          <a className={`${styles.button} ${styles.primary}`} href="#projetos">
             Ver projetos
           </a>
-          <a className="button button-secondary" href={profile.resume}>
-            Baixar curriculo
+          <a className={`${styles.button} ${styles.secondary}`} href={profile.resume}>
+            Baixar currículo
           </a>
-          <a className="button button-secondary" href={`mailto:${profile.email}`}>
+          <a className={`${styles.button} ${styles.secondary}`} href={`mailto:${profile.email}`}>
             Entrar em contato
           </a>
         </div>
       </div>
 
-      <aside className="profile-panel" aria-label="Resumo profissional">
-        <div className="status-row">
-          <span className="status-dot" />
+      <aside className={styles.panel} aria-label="Resumo profissional">
+        <div className={styles.statusRow}>
+          <span className={styles.statusDot} />
           <span>{profile.availability}</span>
         </div>
-        <div className="code-card">
-          <span className="code-line">
+        <div className={styles.codeCard}>
+          <span>
             <b>const</b> dev = {"{"}
           </span>
           {codeHighlights.map((line) => (
-            <span className="code-line indent" key={line}>
+            <span className={styles.indent} key={line}>
               {line}
             </span>
           ))}
-          <span className="code-line">{"}"}</span>
+          <span>{"}"}</span>
         </div>
-        <div className="quick-stats">
+        <div className={styles.quickStats}>
           {quickStats.map((stat) => (
             <div key={stat.label}>
               <strong>{stat.value}</strong>

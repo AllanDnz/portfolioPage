@@ -1,13 +1,14 @@
-import { aboutParagraphs } from "@/data/portfolio";
+﻿import { aboutParagraphs } from "@/data/portfolio";
+import styles from "./AboutSection.module.scss";
 
 export function AboutSection() {
   return (
-    <section className="section" id="sobre">
-      <div className="section-heading">
-        <p className="eyebrow">Sobre</p>
-        <h2>Transformando ideias em software!</h2>
+    <section className={styles.section} id="sobre">
+      <div className={styles.heading}>
+        <p className={styles.eyebrow}>Sobre</p>
+        <h2>Transformando ideias em software.</h2>
       </div>
-      <div className="about-grid">
+      <div className={styles.grid}>
         {aboutParagraphs.map((paragraph) => (
           <p key={paragraph}>{paragraph}</p>
         ))}

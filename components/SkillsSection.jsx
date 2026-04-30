@@ -1,23 +1,24 @@
-import { skillGroups } from "@/data/portfolio";
+﻿import { skillGroups } from "@/data/portfolio";
+import styles from "./SkillsSection.module.scss";
 
 export function SkillsSection() {
   return (
-    <section className="section skills-section" id="skills">
-      <div className="section-heading">
-        <p className="eyebrow">Skills</p>
+    <section className={styles.section} id="skills">
+      <div className={styles.heading}>
+        <p className={styles.eyebrow}>Skills</p>
         <h2>Hard e Soft Skills</h2>
       </div>
 
-      <div className="skill-groups skill-groups-grid">
+      <div className={styles.grid}>
         {skillGroups.map((group) => (
-          <div key={group.title}>
+          <div className={styles.card} key={group.title}>
             <h3>{group.title}</h3>
             {group.sections ? (
-              <div className="skill-subgroups">
+              <div className={styles.subgroups}>
                 {group.sections.map((section) => (
-                  <div className="skill-subgroup" key={section.title}>
+                  <div className={styles.subgroup} key={section.title}>
                     <h4>{section.title}</h4>
-                    <div className="tags large">
+                    <div className={styles.tags}>
                       {section.skills.map((skill) => (
                         <span key={skill}>{skill}</span>
                       ))}
@@ -26,7 +27,7 @@ export function SkillsSection() {
                 ))}
               </div>
             ) : (
-              <div className="tags large">
+              <div className={styles.tags}>
                 {group.skills.map((skill) => (
                   <span key={skill}>{skill}</span>
                 ))}

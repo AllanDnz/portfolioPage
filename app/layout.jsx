@@ -1,11 +1,11 @@
-import "./globals.css";
+﻿import "./globals.css";
 
 export const metadata = {
-  title: "Allan Cristhian | Junior Software Developer",
+  title: "Allan Cristhian | Desenvolvedor Full Stack Jr.",
   description:
-    "Portfolio de Allan Cristhian, desenvolvedor junior full stack com experiencia em Java, Spring Boot, SQL, APIs e produtos financeiros.",
+    "Portfólio de Allan Cristhian, desenvolvedor full stack júnior com experiência em Java, Spring Boot, SQL, APIs e produtos financeiros.",
   openGraph: {
-    title: "Allan Cristhian | Junior Software Developer",
+    title: "Allan Cristhian | Desenvolvedor Full Stack Jr.",
     description:
       "Desenvolvedor full stack com foco em qualidade, APIs, dados e produtos financeiros.",
     type: "website",
