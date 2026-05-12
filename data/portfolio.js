@@ -82,7 +82,7 @@ export const projects = [
       "Base preparada para evoluir com filtros, gráficos e persistência.",
     ],
     links: [
-      { href: "#contato", label: "Detalhes" },
+      { href: "#contato", label: "Ver projeto" },
       { href: "https://github.com/AllanDnz", label: "GitHub" },
     ],
   },
@@ -106,7 +106,7 @@ export const skillGroups = [
       },
       {
         title: "Workflow e ferramentas",
-        skills: ["Git", "GitHub", "Docker", "JIRA", "Postman", "Scrum", "Kanban"],
+        skills: ["Git", "GitHub", "Docker", "JIRA", "Postman", "Scrum", "Kanban", "RabbitMQ", "Redis"],
       },
     ],
   },
