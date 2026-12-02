@@ -5,9 +5,9 @@
   github: "https://github.com/AllanDnz",
   instagram: "https://www.instagram.com/httpsdnzallan/",
   resume: "/curriculo-allan-cristhian.pdf",
-  headline: "Desenvolvedor Full Stack Jr.",
+  headline: "Desenvolvedor Full Stack e Android",
   summary:
-    "Sou Allan Cristhian, estudante de Engenharia da Computação pela UFPB e desenvolvedor com experiência em soluções escaláveis, mensageria e bancos de dados relacionais, aplicando princípios como Clean Code e boas práticas de arquitetura.",
+    "Sou Allan Cristhian, estudante de Engenharia da Computação na UFPB e estagiário de desenvolvimento de software na Phoebus. Trabalho com aplicações Android em Kotlin e Jetpack Compose e tenho experiência em desenvolvimento full stack, APIs REST, mensageria e bancos de dados relacionais.",
   availability: "Aberto a oportunidades e projetos",
 };
 
@@ -20,20 +20,21 @@ export const navigationItems = [
 ];
 
 export const quickStats = [
-  { value: "Asaas", label: "Estagiário de Eng. de Software" },
+  { value: "Phoebus", label: "Estágio em desenvolvimento Android" },
   { value: "Formação", label: "Eng. da Comp." },
   { value: "Full Stack", label: "Jr." },
 ];
 
 export const codeHighlights = [
-  'stack: "Java (Spring Boot), Angular, SQL, Python",',
-  'focus: "Full stack e APIs REST",',
+  'stack: "Kotlin, Jetpack Compose, Spring Boot, Angular",',
+  'focus: "Android, full stack e APIs REST",',
   'architecture: "Clean Code, SOLID, design em camadas",',
   'async: "Filas, mensageria e processamento assíncrono",',
   'workflow: "Docker, Git, JIRA, Postman, metodologias ágeis",',
 ];
 
 export const aboutParagraphs = [
+  "Na Phoebus, desenvolvo e mantenho aplicações Android com Kotlin e Jetpack Compose, aplicando MVVM e escrevendo testes unitários e de interface.",
   "Sou um desenvolvedor com foco em full stack e construção de soluções bem estruturadas, com qualidade, organização e escalabilidade. Tenho experiência com POO, boas práticas como Clean Code e SOLID, além de modelagem de dados e consultas SQL.",
   "Também atuo com desenvolvimento e testes de APIs utilizando Postman ou Insomnia, além de metodologias ágeis como Scrum e Kanban no dia a dia.",
 ];
@@ -94,7 +95,11 @@ export const skillGroups = [
     sections: [
       {
         title: "Linguagens",
-        skills: ["Java", "JavaScript", "Python", "TypeScript"],
+        skills: ["Kotlin", "Java", "JavaScript", "Python", "TypeScript"],
+      },
+      {
+        title: "Desenvolvimento Android",
+        skills: ["Jetpack Compose", "Coroutines", "Flow", "Retrofit", "Room", "JUnit", "MVVM"],
       },
       {
         title: "Frameworks",
@@ -124,6 +129,19 @@ export const skillGroups = [
 ];
 
 export const timelineItems = [
+  {
+    title: "Phoebus - Estagiário em Desenvolvimento de Software",
+    description:
+      "Atuo no desenvolvimento e na manutenção de aplicações Android, da implementação de funcionalidades à investigação de problemas e à revisão de código.",
+    responsibilities: [
+      "Desenvolvo funcionalidades em Kotlin e implemento e mantenho interfaces declarativas com Jetpack Compose.",
+      "Aplico MVVM para organizar o código e facilitar testes e manutenção. Uso Coroutines e Flow em operações assíncronas e no gerenciamento de estado.",
+      "Integro APIs REST com Retrofit e uso Room para persistir e gerenciar dados locais.",
+      "Escrevo testes unitários e de interface com JUnit e ferramentas do ecossistema Android. Investigo bugs, identifico suas causas e implemento correções.",
+      "Participo de revisões de código e cerimônias da equipe, acompanho as atividades e comunico impedimentos.",
+      "Mantenho a documentação técnica atualizada e compartilho conhecimento com a equipe.",
+    ],
+  },
   {
     title: "Asaas - Estagiário de Engenharia de Software",
     description: `

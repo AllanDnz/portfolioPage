@@ -47,6 +47,18 @@
   }
 }
 
+.item + .item {
+  border-top: 1px solid var(--line);
+}
+
+.responsibilities {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding-inline-start: 20px;
+  color: var(--muted);
+}
+
 @media (max-width: 560px) {
   .section {
     width: min(100% - 24px, 1120px);

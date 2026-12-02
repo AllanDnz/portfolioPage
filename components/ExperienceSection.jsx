@@ -14,6 +14,13 @@ export function ExperienceSection() {
           <div className={styles.item} key={item.title}>
             <h3>{item.title}</h3>
             <p>{item.description}</p>
+            {item.responsibilities?.length > 0 && (
+              <ul className={styles.responsibilities}>
+                {item.responsibilities.map((responsibility) => (
+                  <li key={responsibility}>{responsibility}</li>
+                ))}
+              </ul>
+            )}
           </div>
         ))}
       </div>
